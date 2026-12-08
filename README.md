@@ -4,6 +4,8 @@ George I Rákóczi, Prince of Transylvania, asks Queen Christina of Sweden to se
 
 **Read in part.** This edition counts 91 of 120 encrypted words as sure (75.83%). Eleven are probable, fourteen require editorial restoration and four remain unresolved. The Latin and English mark all three kinds of hole. [Latin reading](reading_la.md) · [English translation](translation_en.md) · [Word-by-word count](words.tsv)
 
+**Archived:** [doi:10.5281/zenodo.24962241](https://doi.org/10.5281/zenodo.24962241) (version 1.0.0; all versions: [doi:10.5281/zenodo.24962240](https://doi.org/10.5281/zenodo.24962240)).
+
 ## Historical setting
 
 Rákóczi reports that he has arrived safely at Sárospatak. In clear Latin he says that the province beyond the Tisza has come under his control without bloodshed, apart from one fortress. In cipher he describes the emperor levying troops and reminds Christina of an earlier agreement. A November 1643 undertaking specifies 100,000 thalers and a further 36,000 conditional on Ottoman consent. A January letter to Torstensson repeats the terms. [Szilágyi, document LIV](https://real-eod.mtak.hu/2834/1/1_MHHD_Okmanytarak_Diplomataria_21.pdf#page=122) · [Wibling, p. 610](https://real-j.mtak.hu/4100/1/MagyarTortenelmiTar_1892_40_3_15.pdf#page=614)
