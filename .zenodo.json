@@ -1,0 +1,21 @@
+{
+  "title": "George I Rákóczi to Queen Christina, 22 February 1644: a partial decipherment",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "keywords": [
+    "historical cryptography",
+    "Transylvania",
+    "Sweden",
+    "Latin",
+    "nomenclator"
+  ],
+  "license": "cc-by-4.0",
+  "description": "A transcription and partial reading of the Sárospatak letter, with the operative entries of the Rakocy Clavis, an English translation and a word-by-word assessment."
+}

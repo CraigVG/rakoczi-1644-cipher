@@ -1,0 +1,26 @@
+# Mechanical decryption in manuscript order. Each value retains its written ending.
+# Slash separates alternative key values. A question mark marks an uncertain value or trace.
+L04  c | u | m | Justus^to | Felicitas^u | c | o | n | t | r | a | Imperator^em | r | o | m | a | n | o | r
+L05  u | m | Anxietas^ros | e | a/t | i | n | Ungaria Superior | Bellum | c | o | n | t | r | a | e | u | n | d | e | m
+L06  g | e | s | a/t | u | r | o | s | «clear» | a | u | ? | p | i | c | a
+L07  t | i | s | u | m | u | s | «clear»
+L09  i
+L10  a | m | u | l | t | e | r | i/c | u | s | e | t | i | a | m | p | e | r | g | e | m | u
+L11  s | «clear» | Generalis^em | «clear» | Longitudo^oribus | Regnum^is | (Bellum) gerere | Caesar^em | w | e | r | o
+L12  n | o | n | Parvus^em | Miles^tum | Manus^m | Adversarij^sus | n | o | s | Legere | Intelligere^amus | «clear»
+L13  (Bellum) gerere^utis/ntis? | s | i/c
+L14  b | i | Commendare^tissimos | Habere | «clear» | q | u | a | e | Medicamentum^e | e | i | u | s | d | e
+L15  m | Tractare^ta | c | o | n | c | l | u | s | a | Compromittere^ssa | s | u | n | a/t | a | d | Bellum^i | i | a | m
+L16  Suscipere^ti | Continuare^tionem | Spectare^ntia | Debilitare^ito | Tempestas^ore | Implere | n | e | l | e | t | e | a/t | i/c | i | a/t | Benignitas^ne
+L17  d | e | n | o | b | i/c | s | Providentia^re | n | e | c | e | p | t | o | i | n | Negotium^o | «clear»
+L18  Mittere^ndis | 136000 | i | m | p | e | r | i | a/t | l | i/c | b | u | s | a | c | 3000
+L19  Pedites^ibus | Defectio^tum | a | l | i/c | q | u | e | m | e | n | a | b | s | e | n | n | i/c | a | w | s
+L20  d | Experiri^…r… | Intelligere^…es? | p | o | r | r | o | Ordinarius^…? | c | o | n | f | o | e | d | e | r | a | a/t
+L21  ? | s | d | e | Tractare^nda | e | t | c | o | n | c | l | u | d | e | n | d | a | Universus^ali
+L22  Pax^ce | Consultare | «clear» | d | i/c | l | i
+L23  a | e | n | t | e | l | r | e | q | i/c | r | i | m | u | s | w | e | l | i | t
+L24  Benignitas^e | Perpendere | n | o | s | «clear» | Literae plenipotentiales | w | Generalis^i | Dare^tas | c | o | n | f
+L25  e | d | e | r | a | t | o | s | «clear» | Factio^os | e | a/t | i | t | a | e | a
+L26  n | d | e | m | Universus^alem | November | e | a/t | c | o | n | c | l | u | d | e | r | e
+L27  l | t | Libertas^rum | Religio^nis | Exercitatio^itum? | Restituere^atur | n | o | s | q | u | e | i/c | l | l | i | n
+L28  c | Excludere^si | Minimus^e | Habere^amur | «clear»
